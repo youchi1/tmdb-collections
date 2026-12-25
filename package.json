@@ -4,7 +4,7 @@
   "description": "Addon lets you explore TMDB Collections, which are essentially grouped movie series. Discover collections featuring newly released movies or browse catalogs of popular and top-rated collections. You can filter by genre or search collections by actor, director, writer, movie or collection name in any language.",
   "main": "server.js",
   "scripts": {
-    "start": "node -r ./lib/logger server.js",
+    "start": "MALLOC_ARENA_MAX=2 node -r ./lib/logger server.js",
     "dev": "nodemon server.js --dev",
     "dev:buffer": "nodemon server.js --dev --buffer",
     "format": "prettier --write \"**/*.{js,json,md}\"",
@@ -29,7 +29,6 @@
   "homepage": "https://github.com/youchi1/tmdb-collections#readme",
   "dependencies": {
     "@keyv/sqlite": "^4.0.6",
-    "@resolid/keyv-sqlite": "^5.0.1",
     "cache-manager": "^6.3.2",
     "cacheable": "^1.8.8",
     "dotenv": "^16.4.7",
